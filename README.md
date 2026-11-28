@@ -1,104 +1,32 @@
 # Hi, I'm Osama Anshasi 👋
 
-### Junior Backend Developer | C# | ASP.NET Core
+### Junior Backend Developer | C# & ASP.NET Core
 
-Computer Science graduate from **The Hashemite University**, passionate about backend engineering, software architecture, and building reliable, maintainable applications.
+Computer Science graduate from **The Hashemite University** and former Backend Intern at **ITG**.
 
-I enjoy solving problems, understanding how systems work under the hood, and continuously improving my engineering skills.
-
----
-
-### 👨‍💻 About Me
-
-- 🎓 Computer Science Graduate from The Hashemite University.
-- 💼 Former Backend ASP.NET Core Intern at **Integrated Technology Group (ITG)**.
-- 🚀 Built an AI-powered HR Management System using ASP.NET Core and React.
-- 🏗️ Interested in Clean Architecture, Database Engineering, and Backend Performance.
-- 🐳 Exploring Docker, Linux, Cloud Computing, and DevOps.
-- 🤖 Interested in integrating AI capabilities into software applications.
-- 📚 Always learning and working on improving my software engineering skills.
-
----
+Passionate about building reliable backend applications, software architecture, and exploring cloud technologies.
 
 ### 🛠️ Tech Stack
 
-**Languages & Backend**
-- C#
-- ASP.NET Core Web API
-- Entity Framework Core
-- LINQ
-- RESTful APIs
-
-**Databases**
-- Microsoft SQL Server
-- Database Design
-- SQL Query Optimization
-- Database Indexing
-
-**Authentication & Security**
-- JWT Authentication
-- ASP.NET Core Identity
-- Role-Based Authorization
-
-**Software Engineering**
-- Object-Oriented Programming (OOP)
-- SOLID Principles
-- Clean Architecture
-- Dependency Injection
-- Unit Testing (xUnit, Moq)
-
-**Tools & Technologies**
-- Git & GitHub
-- Docker & Docker Compose
-- Linux
-- Postman
-- Swagger / OpenAPI
-
-**Currently Exploring**
-- Advanced C# & .NET Internals
-- Database Engineering
-- Azure & Cloud Computing
-- DevOps & CI/CD
-- AI Integration
-
----
+- **Backend:** C#, ASP.NET Core Web API, EF Core, LINQ
+- **Database:** SQL Server, Database Design & Optimization
+- **Architecture:** OOP, SOLID, Clean Architecture
+- **Security:** JWT, ASP.NET Core Identity
+- **Tools:** Git, GitHub, Docker, Linux, Postman
+- **AI:** Gemini API Integration
 
 ### 🚀 Featured Project
 
-**HR Management System – AI-Powered Recruitment Platform**
+**HR Management System**
 
-A full-stack HR and recruitment management system designed to streamline the hiring process and improve candidate evaluation.
+AI-powered recruitment platform built with ASP.NET Core, SQL Server, React, and Docker, featuring JWT authentication, job management, CV processing, and AI-powered candidate analysis.
 
-**Key Features:**
-- RESTful API development using ASP.NET Core.
-- Clean Architecture and layered application design.
-- JWT Authentication and role-based access control.
-- Job management and application tracking.
-- CV uploading and PDF text extraction.
-- AI-powered CV analysis and candidate matching using Google Gemini API.
-- Email verification and OTP functionality.
-- Dockerized application with SQL Server, backend, and frontend.
+### 📚 Currently Learning
 
-**Tech Stack:** C#, ASP.NET Core, Entity Framework Core, SQL Server, React, Docker, Gemini API.
+Advanced .NET, Database Engineering, Docker, Cloud Computing & DevOps.
 
----
+### 📫 Connect With Me
 
-### 🎯 Current Focus
-
-- Strengthening my backend engineering skills.
-- Understanding database indexing and query execution.
-- Improving application performance and scalability.
-- Learning containerization and deployment workflows.
-- Exploring Cloud Infrastructure and DevOps practices.
-
----
-
-### 📫 Let's Connect
-
-- 💼 LinkedIn: [Osama Anshasi](https://www.linkedin.com/in/osama-anshasi-571a12329/)
-- 💻 GitHub: [anshase2](https://github.com/anshase2)
-- 📧 Email: [osamaanshase321@gmail.com](mailto:osamaanshase321@gmail.com)
-
----
-
-⭐ Open to Junior Backend Developer opportunities, collaboration, and continuous learning.
+- [LinkedIn](https://www.linkedin.com/in/osama-anshasi-571a12329/)
+- [GitHub](https://github.com/anshase2)
+- [Email](mailto:osamaanshase321@gmail.com)
